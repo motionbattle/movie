@@ -1,0 +1,17 @@
+{
+  "name": "우리반 추억 상영회",
+  "short_name": "추억 상영회",
+  "description": "사진만 올리면 우리 반 1년이 한 편의 영화가 돼요",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a0e10",
+  "theme_color": "#1a0e10",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
